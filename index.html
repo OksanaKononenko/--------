@@ -32,10 +32,15 @@
       <div class="hero-text">
         <h1>Юлия Тюлькина</h1>
         <p class="p-hero-text">фотограф / видеооператор </p> 
-      <button class="btn">  Записаться на фотоссесию 
+        <a href="#form" class="btn">Записаться на фотоссесию </a>
+   
      </button> 
     
     </div> 
+
+
+
+
       <div class="hero-image">
         <img src="images/1.png" alt="Юлия Тюлькина">
       </div>
@@ -50,12 +55,27 @@
        <h2>Обо мне</h2>
        <!-- <div class="about-content">  -->
     <div class="layout-container">
-             <div class="about-img">
-     
-          <img src="images/3.jpg" alt="foto" width="284", height="370" class="about-img1">
-          <p class="about-p">Юлия Тюлькина</p>
-        </div>
-    
+ 
+<!-- figure + figcaption для цієї картки -->
+       <!--      <div class="about-img">     
+          <img src="images/3.jpg" alt="foto" width="284", height="370" class="about-img1">         
+          <span class="about-p"> Юлия Тюлькина</span> 
+        </div> -->
+  
+    <!--приклад
+  <figure>
+  <img src="mountain.jpg" alt="Засніжена вершина гори під час заходу сонця">
+  <figcaption>Рис. 1. Вид на вершину Евересту ввечері.</figcaption>
+  </figure> -->  
+
+
+<figure class="about-img">
+  <img src="images/3.jpg" alt="фото фотографа"  width="284", height="370" class="about-img1">
+  <figcaption class="about-p">Юлия Тюлькина.</figcaption>
+</figure>
+
+
+
      <div class="about-text">  
             <h3>Привет! Меня зовут Юля, я фотограф из Винницы</h3>
             <p>
@@ -78,7 +98,9 @@
        <h2>Портфолио</h2>
       <div class="portfolio-box">
           <div class="layout-container"> 
-        <article class="card">
+
+
+        <!-- <article class="card">
           <img src="images/5-1.jpg" alt="foto5"  class="img-card">
           <h3>Свадебный образ</h3>
           <p>
@@ -87,17 +109,36 @@
              tempora reiciendis tempore at iusto inventore. Placeat, quos impedit? Consequuntur, harum quas.
           </p>
             <button class="card-button">Все фото</button>
-        </article>
+        </article> -->
 
-        <article class="card">
-      <img src="images/5-1.jpg" alt="foto5"  class="img-card">
-          <h3 >Вечерний макияж</h3>
-           <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+<!-- figure + figcaption  -->
+  <figure class="card">
+  <img src="images/5-1.jpg" alt="Дівчина " class="img-card" >
+  <figcaption>
+    <h3>Свадебный образ</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
             Natus quisquam recusandae distinctio aspernatur sapiente nihil quo dolorum accusamus,
              tempora reiciendis tempore at iusto inventore. Placeat, quos impedit? Consequuntur, harum quas.
-          </p>
-          <button class="card-button">Все фото</button>
+         </p>   
+  </figcaption>
+  <button class="card-button">Все фото</button>
+</figure>
+
+<!--article і figure + figcaption  -->
+<!-- У такій структурі <article> виступає загальним контейнером для всієї картки, а <figure> групує візуальну частину з її підписом. -->
+        <article class="card">
+          
+       <figure class="card">
+  <img src="images/5-1.jpg" alt="Дівчина " class="img-card" >
+  <figcaption>
+    <h3>Свадебный образ</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Natus quisquam recusandae distinctio aspernatur sapiente nihil quo dolorum accusamus,
+             tempora reiciendis tempore at iusto inventore. Placeat, quos impedit? Consequuntur, harum quas.
+         </p>   
+  </figcaption>  
+</figure>
+ <button class="card-button">Все фото</button>
      
         </article>
 
@@ -122,55 +163,68 @@
        <!-- <div class="price-cards">   -->
         <div class="layout-container-price "> 
      
-     <article class="price">
+     <figure class="price">
+      <figcaption>
          <div> <img src="images/IMG_1122 2.jpg" alt="price"  class="price-img" >
         
           <h3 class="price-h3">Дневной макияж</h3> </div>
 
-          <div class="jj">
-          <p class="cost">Продолжительность  </p>
+          <div class="price-list">
+          <p >Продолжительность  </p>
        <p><strong>1 час</strong></p>      
       </div>
       
- <div class="jj">
-          <p class="cost">Время обработки фото</p>
+ <div class="price-list">
+          <p >Время обработки фото</p>
           <p><strong>5 дней</strong></p>
         </div>
- <div class="jj">
-          <p class="cost">Количество фото</p>
+ <div class="price-list">
+          <p  >Количество фото</p>
           <p><strong>20 штук</strong></p>
         </div>
         <!-- ------------------------- -->
- <div class="jj">
+ <div class="price-list">
           <p class="cost2">200 грн</p>
            
-  <button class="btn-small-cost">Заказать сейчас</button>       </article>
+  <a href="#form" class="btn-small-cost"   >Заказать сейчас</a>   
+   </figcaption>
+ </figure>
 <!-- ------------------------------ -->
-     <article class="price">
+    <figure class="price">
+      <figcaption>
          <div> <img src="images/IMG_1122 2.jpg" alt="price"  class="price-img" >
         
           <h3 class="price-h3">Видеосъемка</h3> </div>
-          <div class="jj">
+          <div class="price-list">
           <p class="cost">Продолжительность  </p>
        <p><strong>1 час</strong></p>      
       </div>
       
- <div class="jj">
+ <div class="price-list">
           <p class="cost">Время обработки фото</p>
           <p><strong>5 дней</strong></p>
         </div>
- <div class="jj">
+ <div class="price-list">
           <p class="cost">Количество фото</p>
           <p> <strong>20 штук</strong></p>
         </div>
                         <!----------------------------  -->
- <div class="jj">
+ <div class="price-list">
           <p class="cost2">300 грн</p>
-       <button class="btn-small-cost">Заказать сейчас</button>
- </div>  </article>
+       <a href="#form" class="btn-small-cost">Заказать сейчас</a>
+ </div> 
+ </figcaption>
+ </figure>
      
     </div>
   </section>
+
+
+  
+    <!-- <figure>
+  <img src="mountain.jpg" alt="Засніжена вершина гори під час заходу сонця">
+  <figcaption>Рис. 1. Вид на вершину Евересту ввечері.</figcaption>
+</figure> -->
 
   <!--5 CONTACT ----------------------------------------->
   <section id="contact" class="container contact">
@@ -179,13 +233,13 @@
 <!-- <div class="price-cards"> -->
       <div class="layout-container"> 
   <div  class="layout-container-con" >
-     <img src="images/IMG.jpg" alt="uoiuo" class="g">
-     <img src="images/IMG_7684 1.jpg" alt="uoiuo"    class="gg">
+     <img src="images/IMG.jpg" alt="фото1 для колажа" class="foto1-grup">
+     <img src="images/IMG_7684 1.jpg" alt="фото1 для колажа"    class="foto2-grup">
   
 </div>
 
 <!-- ----------------------------------------- -->
-     <div>
+     <div id="form">
       <form  class="form">  
   <input type="text" id="name" name="name" required  placeholder="Имя"> 
   <input type="email" id="email" name="email" required  placeholder="Телефон"> 
@@ -205,13 +259,24 @@
 <footer  > 
  
     <a href="#" class="logo "><img src="images/Logo.svg" alt="logo"  ></a>
-    <nav class="nav ">
-     <a href="#portfolio"><img src="images/instagram.svg" alt=""></a> 
-      <a href="#about"><img src="images/f 1.svg" alt="" class="footer-icon"></a>
-     
-      <a href="#prices"><img src="images/email (1).svg" alt=""></a>
-    
- </nav>
+ 
+ <nav class="nav ">
+       <!-- замінити почилання на фонове зображення -->
+ <!-- <a href="# "><img src="images/instagram.svg" alt="instagram"></a> 
+      <a href="# "><img src="images/f 1.svg" alt="facebook" class="footer-icon"></a>     
+      <a href="#"><img src="images/email (1).svg" alt="email"></a>  -->  
+
+
+    <!-- якщо ми видалимо тег <img>, посилання <a> стане порожнім. Оскільки посилання за замовчуванням є рядковими елементами (display: inline), вони не мають власної ширини чи висоти без контенту.
+Щоб іконка з’явилася як фон, нам потрібно змінити поведінку посилання. -->
+<a href="#" class="footer-icon footer-icon footer-icon1"> </a> 
+      <a href="# " class="footer-icon footer-icon2"> </a>     
+      <a href="#" class="footer-icon footer-icon3"> </a> 
+
+
+
+
+</nav> 
    <a href="tel:06676576787" class="nav " >06676576787</a> 
     
    </div>
