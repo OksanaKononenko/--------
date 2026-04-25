@@ -12,10 +12,10 @@ body {
  .container {
  
   width: 1170px;
-  height: auto;
+ 
  
   margin: 0 auto;
- margin-bottom: 70px;
+padding-bottom: 70px;
   
 
 } 
@@ -176,19 +176,11 @@ height: 330px;
 margin-left: 100px;
  }
 /* ------------------------------------4 portfolio----------------------------------------------------- */
-.prices-h2 {
-  margin-top: 150px;
-  margin-bottom: 50px;
-  font-size: 64px;
-  font-weight: 600;
-  color: #232323;
-  width: 420px;
-  height: 80px;
-}
+
 
 .portfolio-box {
    width: 1170px;
-  height: 800px;
+  /* height: 800px; збиває висоту контейнерв */
 } 
 
 
@@ -236,6 +228,17 @@ margin-left: 100px;
 }  
 
 /* --------------------------------------------------------------5 price-------------------------------- */
+.prices-h2 {
+  /* margin-top: 150px;   Відступи краще задавати через секції, а не провалювання*/
+  /* margin-bottom: 50px; */
+  font-size: 64px;
+  font-weight: 600;
+  color: #232323;
+  /* width: 420px;
+  height: 80px;*/
+} 
+
+
 .layout-container-price  {     
 display: flex; 
   justify-content: space-between;
